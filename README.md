@@ -1,4 +1,4 @@
-# MyAwesomeProject
+# MySuperProject
 ## Java and spring project 
 ### Мой план на жтот проект: 
 - Изучить все уровни вплоть до многопоточности
